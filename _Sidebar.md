@@ -7,5 +7,15 @@ Style Guide
 - [[Icons|Icons]]
 
 Conventions
+- [[Text|Text]]
+- [[Dates|Dates]]
+- [[Stanford brand bar|Stanford brand bar]]
+- [[Stanford global footer|Stanford global footer]]
+- [[SUL footer|SUL footer]]
+- [[Feedback form|Feedback form]]
 
 Accessibility
+- [[Why?|Why?]]
+- [[Checklist|Checklist]]
+- [[Common patterns|Common patterns]]
+- [[Tools and resources|Tools and resources]]
