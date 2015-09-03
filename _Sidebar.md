@@ -18,4 +18,4 @@ Accessibility
 - [[Why?|Why?]]
 - [[Checklist|Checklist]]
 - [[Common patterns|Common patterns]]
-- [[Tools| Tools for finding accessibility problems]]
+- [[Tools and Techniques| Tools for finding accessibility problems]]
