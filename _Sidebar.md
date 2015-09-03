@@ -10,6 +10,7 @@ Conventions
 - [[Text|Text]]
 - [[Dates|Dates]]
 - [[Stanford brand bar|Stanford brand bar]]
+- [[Login and user menu|Login and user menu]]
 - [[Stanford global footer|Stanford global footer]]
 - [[SUL footer|SUL footer]]
 - [[Feedback form|Feedback form]]
