@@ -1,5 +1,3 @@
-### Motivations for increasing our focus on accessibility
-
 Stanford now has a clear statement on accessibility goals:
 
 > Stanford websites and web-based applications must either conform to WCAG 2.0 Level AA or their content and functionality be made available to users on request in an equally effective and accessible alternative manner.
