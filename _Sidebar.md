@@ -16,6 +16,6 @@ Conventions
 
 Accessibility
 - [[Why?|Why? Motivations for increasing our focus on accessibility]]
-- [[Checklist|Checklist]]
+- [[Checklist|Checklist: Common accessibility problem areas]]
 - [[Common patterns|Common patterns]]
 - [[Tools and Techniques| Tools for finding accessibility problems]]
